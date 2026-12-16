@@ -25,77 +25,77 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fa-36224@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260921T110000
 DTEND;TZID=Europe/Berlin:20260921T130000
-SUMMARY:Studienjahreröffnung
+SUMMARY:Studienjahreröffnung (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\nDozent*innen: Dennenesch Zoudé\, Andreas Bareiss\, Ja
- n Pinkava\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-21&
- to=2026-09-21
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Dennenesch Zoudé\, Andreas Bareiss\, J
+ an Pinkava\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-21
+ &to=2026-09-21
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38794@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260921T170000
 DTEND;TZID=Europe/Berlin:20260921T193000
-SUMMARY:ASTA stellt sich vor & Pat*innentreffen
+SUMMARY:ASTA stellt sich vor & Pat*innentreffen (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 26-09-21&to=2026-09-21
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 026-09-21&to=2026-09-21
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36231@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260922T093000
 DTEND;TZID=Europe/Berlin:20260922T163000
-SUMMARY:VFX License // VFX Führerschein
+SUMMARY:VFX License // VFX Führerschein (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Denis Krez\, Anna Matacz\n\nDi: 22.09.20
- 26 Auftakt VFX Führerschein\n\nMi: 23.09.2026 VFX Führerschein Seminar u
- nd Test\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-22&to
- =2026-09-22
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Denis Krez\, Anna Matacz\n\nDi: 22.09.2
+ 026 Auftakt VFX Führerschein\n\nMi: 23.09.2026 VFX Führerschein Seminar 
+ und Test\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-22&t
+ o=2026-09-22
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36232@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260923T093000
 DTEND;TZID=Europe/Berlin:20260923T163000
-SUMMARY:VFX License // VFX Führerschein
+SUMMARY:VFX License // VFX Führerschein (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Denis Krez\, Anna Matacz\n\nDi: 22.09.20
- 26 Auftakt VFX Führerschein\n\nMi: 23.09.2026 VFX Führerschein Seminar u
- nd Test\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-23&to
- =2026-09-23
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Denis Krez\, Anna Matacz\n\nDi: 22.09.2
+ 026 Auftakt VFX Führerschein\n\nMi: 23.09.2026 VFX Führerschein Seminar 
+ und Test\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-23&t
+ o=2026-09-23
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36241@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260924T093000
 DTEND;TZID=Europe/Berlin:20260924T163000
-SUMMARY:Richtige und falsche Bilder
+SUMMARY:Richtige und falsche Bilder (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Lily Erlinger\, Thomas Schadt\n\nhttps:/
- /ev3nts.filmakademie.de/user/student/?from=2026-09-24&to=2026-09-24
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Lily Erlinger\, Thomas Schadt\n\nhttps:
+ //ev3nts.filmakademie.de/user/student/?from=2026-09-24&to=2026-09-24
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40088@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260924T120000
 DTEND;TZID=Europe/Berlin:20260924T170000
 SUMMARY:Coaching (optional)
@@ -108,46 +108,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36242@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260925T093000
 DTEND;TZID=Europe/Berlin:20260925T163000
-SUMMARY:Richtige und falsche Bilder
+SUMMARY:Richtige und falsche Bilder (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Lily Erlinger\, Thomas Schadt\n\nhttps:/
- /ev3nts.filmakademie.de/user/student/?from=2026-09-25&to=2026-09-25
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Lily Erlinger\, Thomas Schadt\n\nhttps:
+ //ev3nts.filmakademie.de/user/student/?from=2026-09-25&to=2026-09-25
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36287@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260928T093000
 DTEND;TZID=Europe/Berlin:20260928T163000
-SUMMARY:Filmgeschichte 2
+SUMMARY:Filmgeschichte 2 (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Bernd Kiefer\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-09-28&to=2026-09-28
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Bernd Kiefer\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-09-28&to=2026-09-28
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36288@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260929T093000
 DTEND;TZID=Europe/Berlin:20260929T163000
-SUMMARY:Filmgeschichte 2
+SUMMARY:Filmgeschichte 2 (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Bernd Kiefer\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-09-29&to=2026-09-29
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Bernd Kiefer\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-09-29&to=2026-09-29
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39000@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260929T170000
 DTEND;TZID=Europe/Berlin:20260929T193000
 SUMMARY:Cine Classics (optional)
@@ -161,139 +161,141 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37883@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260930T093000
 DTEND;TZID=Europe/Berlin:20260930T123000
 SUMMARY:Handling studentischer Projekte\, Urheber- und Leistungsschutzrecht
- e & Distribution
+ e & Distribution (optional)
 LOCATION:M 0.23b (ICLA)
-DESCRIPTION:Pflicht\nDozent*innen: Peter Beutel\, Sigrid Gairing\, Cordula 
- Landt\, Katharina Schreiner\n\nhttps://ev3nts.filmakademie.de/user/student
- /?from=2026-09-30&to=2026-09-30
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Peter Beutel\, Sigrid Gairing\, Cordula
+  Landt\, Katharina Schreiner\n\nhttps://ev3nts.filmakademie.de/user/studen
+ t/?from=2026-09-30&to=2026-09-30
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37884@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260930T133000
 DTEND;TZID=Europe/Berlin:20260930T153000
-SUMMARY:ePRO\, eDispo & DiFipo
+SUMMARY:ePRO\, eDispo & DiFipo (optional)
 LOCATION:M 1.31 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Silke Harten-Preiss\, Wolfgang Kerber\, 
- Cordula Landt\, Nils Raabe\n\nhttps://ev3nts.filmakademie.de/user/student/
- ?from=2026-09-30&to=2026-09-30
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Silke Harten-Preiss\, Wolfgang Kerber\,
+  Cordula Landt\, Nils Raabe\n\nhttps://ev3nts.filmakademie.de/user/student
+ /?from=2026-09-30&to=2026-09-30
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38094@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20260930T153000
 DTEND;TZID=Europe/Berlin:20260930T183000
-SUMMARY:KickOff Zweitjahresprojekte
+SUMMARY:KickOff Zweitjahresprojekte (optional)
 LOCATION:M 1.31 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Igor Dovgal\, Verena Fels\, Silke Harten
- -Preiss\, Olivia Marten\, Roland Mönch\, Silke Regele\, Thomas Siegle\n\n
- https://ev3nts.filmakademie.de/user/student/?from=2026-09-30&to=2026-09-30
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Igor Dovgal\, Verena Fels\, Silke Harte
+ n-Preiss\, Olivia Marten\, Roland Mönch\, Silke Regele\, Thomas Siegle\n\
+ nhttps://ev3nts.filmakademie.de/user/student/?from=2026-09-30&to=2026-09-3
+ 0
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39774@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T093000
 DTEND;TZID=Europe/Berlin:20261001T101500
-SUMMARY:Case Study: Mimi und ich (Deutsch)
+SUMMARY:Case Study: Mimi und ich (Deutsch) (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Rimas Schmidt\n\nhttps://ev3nts.filmakad
- emie.de/user/student/?from=2026-10-01&to=2026-10-01
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Rimas Schmidt\n\nhttps://ev3nts.filmaka
+ demie.de/user/student/?from=2026-10-01&to=2026-10-01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39775@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T103000
 DTEND;TZID=Europe/Berlin:20261001T111500
-SUMMARY:Alumni Case Study: Condenaditos: There Is No Manual
+SUMMARY:Alumni Case Study: Condenaditos: There Is No Manual (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Matisse Gonzalez\, Stefan Michel\n\nCond
- enaditos: There Is No Manual\n\nCondenaditos is a feature film in developm
- ent between Studio Seufz (Germany)\, Ikki Films (France)\, and Amora Films
-  (Spain) and\, as it turns out\, an unlikely case study.\n\nIt tells the s
- tory of Kiki\, the youngest daughter of a Bolivian family living under a g
- enerational curse. When she discovers the curse traces back to her grandfa
- ther's involvement in the Bolivian dictatorship\, she sets out against her
-  family's wishes to find forgiveness and break the curse. A 2D-Animated So
- ft Coming-of-Age Dark Fantasy Political Horror Feature Film for adults.\n\
- nIn this talk\, we'll walk through the project's trajectory: where it came
-  from\, the obstacles we've faced\, and how we're navigating them. But the
-  honest starting point is this: there is no manual for a project like ours
- . No clear precedent\, no established path\, no one to tell us the right s
- teps to take.\n\nAnd yet\, here we are: funded by MFG\, CNC\, The Minitrai
- té\, and now Creative Europe Media.\n\nhttps://ev3nts.filmakademie.de/use
- r/student/?from=2026-10-01&to=2026-10-01
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Matisse Gonzalez\, Stefan Michel\n\nCon
+ denaditos: There Is No Manual\n\nCondenaditos is a feature film in develop
+ ment between Studio Seufz (Germany)\, Ikki Films (France)\, and Amora Film
+ s (Spain) and\, as it turns out\, an unlikely case study.\n\nIt tells the 
+ story of Kiki\, the youngest daughter of a Bolivian family living under a 
+ generational curse. When she discovers the curse traces back to her grandf
+ ather's involvement in the Bolivian dictatorship\, she sets out against he
+ r family's wishes to find forgiveness and break the curse. A 2D-Animated S
+ oft Coming-of-Age Dark Fantasy Political Horror Feature Film for adults.\n
+ \nIn this talk\, we'll walk through the project's trajectory: where it cam
+ e from\, the obstacles we've faced\, and how we're navigating them. But th
+ e honest starting point is this: there is no manual for a project like our
+ s. No clear precedent\, no established path\, no one to tell us the right 
+ steps to take.\n\nAnd yet\, here we are: funded by MFG\, CNC\, The Minitra
+ ité\, and now Creative Europe Media.\n\nhttps://ev3nts.filmakademie.de/us
+ er/student/?from=2026-10-01&to=2026-10-01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39779@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T113000
 DTEND;TZID=Europe/Berlin:20261001T121500
-SUMMARY:Alumni in der Streaming-Branche
+SUMMARY:Alumni in der Streaming-Branche (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Morgane Dubief\, Eun-Zi Kim\, Benjamin M
- unz\, Verena Schilling\, Julius Windhorst\n\nhttps://ev3nts.filmakademie.d
- e/user/student/?from=2026-10-01&to=2026-10-01
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Morgane Dubief\, Eun-Zi Kim\, Benjamin 
+ Munz\, Verena Schilling\, Julius Windhorst\n\nhttps://ev3nts.filmakademie.
+ de/user/student/?from=2026-10-01&to=2026-10-01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39776@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T133000
 DTEND;TZID=Europe/Berlin:20261001T141500
-SUMMARY:Alumni Case Study: Woodblock - Going Spherical and Beyond
+SUMMARY:Alumni Case Study: Woodblock - Going Spherical and Beyond (optional
+ )
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Ilija Brunck\n\nCo-founder Ilija Brunck 
- traces Woodblock's path from its Filmakademie roots to recent large-scale 
- productions at Sphere Las Vegas\, and shares what's next for the studio.\n
- \nhttps://ev3nts.filmakademie.de/user/student/?from=2026-10-01&to=2026-10-
- 01
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Ilija Brunck\n\nCo-founder Ilija Brunck
+  traces Woodblock's path from its Filmakademie roots to recent large-scale
+  productions at Sphere Las Vegas\, and shares what's next for the studio.\
+ n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-10-01&to=2026-10
+ -01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39777@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T143000
 DTEND;TZID=Europe/Berlin:20261001T151500
-SUMMARY:Alumni Case Study: Same Craft\, Different Business
+SUMMARY:Alumni Case Study: Same Craft\, Different Business (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Julian Weiss\n\nA degree in VFX or anima
- tion looks like a ticket to one specific industry. It isn't. It is trainin
- g in judgement - knowing what makes an image hold\, what makes a story lan
- d\, how a production actually gets finished.\n\nJulian Weiss looks back br
- iefly at the pivots that took him from VFX supervision to an agency for in
- teractive formats\, then forward at the part that matters more: navigating
-  change and building on AI.\n\nhttps://ev3nts.filmakademie.de/user/student
- /?from=2026-10-01&to=2026-10-01
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Julian Weiss\n\nA degree in VFX or anim
+ ation looks like a ticket to one specific industry. It isn't. It is traini
+ ng in judgement - knowing what makes an image hold\, what makes a story la
+ nd\, how a production actually gets finished.\n\nJulian Weiss looks back b
+ riefly at the pivots that took him from VFX supervision to an agency for i
+ nteractive formats\, then forward at the part that matters more: navigatin
+ g change and building on AI.\n\nhttps://ev3nts.filmakademie.de/user/studen
+ t/?from=2026-10-01&to=2026-10-01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40803@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T153000
 DTEND;TZID=Europe/Berlin:20261001T190000
 SUMMARY:Creative LÄND - Campus Connect (optional)
@@ -311,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40806@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261001T210000
 DTEND;TZID=Europe/Berlin:20261001T235900
 SUMMARY:Große Jubiläumsparty: 35 Jahre Filmakademie (optional)
@@ -324,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40807@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261002T110000
 DTEND;TZID=Europe/Berlin:20261002T190000
 SUMMARY:Open Campus: Open Ateliers und Werkschau (optional)
@@ -336,7 +338,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40808@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261002T170000
 DTEND;TZID=Europe/Berlin:20261002T190000
 SUMMARY:Screening "Schicksalsmomente der Republik – Wie ein Gericht das L
@@ -353,60 +355,60 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36301@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261005T100000
 DTEND;TZID=Europe/Berlin:20261005T133000
 SUMMARY:Grundlagen Arbeitssicherheit am Set von Film- und Medienproduktione
- n
+ n (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\nDozent*innen: Bernd Michalek\n\nhttps://ev3nts.filmaka
- demie.de/user/student/?from=2026-10-05&to=2026-10-05
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Bernd Michalek\n\nhttps://ev3nts.filmak
+ ademie.de/user/student/?from=2026-10-05&to=2026-10-05
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36302@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261005T143000
 DTEND;TZID=Europe/Berlin:20261005T170000
-SUMMARY:Vertragsgestaltung
+SUMMARY:Vertragsgestaltung (optional)
 LOCATION:M 1.31 Seminarraum
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 26-10-05&to=2026-10-05
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 026-10-05&to=2026-10-05
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36309@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261006T093000
 DTEND;TZID=Europe/Berlin:20261006T163000
-SUMMARY:Filmgeschichte 2 (1/3)
+SUMMARY:Filmgeschichte 2 (1/3) (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Studienleitung\nPflicht\nDozent*innen: Marcus Stiglegger\n\nhtt
- ps://ev3nts.filmakademie.de/user/student/?from=2026-10-06&to=2026-10-06
-CATEGORIES:Pflicht
+DESCRIPTION:Studienleitung\nOptional\nDozent*innen: Marcus Stiglegger\n\nht
+ tps://ev3nts.filmakademie.de/user/student/?from=2026-10-06&to=2026-10-06
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36310@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261007T093000
 DTEND;TZID=Europe/Berlin:20261007T163000
-SUMMARY:Filmgeschichte 2 (1/3)
+SUMMARY:Filmgeschichte 2 (1/3) (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Studienleitung\nPflicht\nDozent*innen: Marcus Stiglegger\n\nhtt
- ps://ev3nts.filmakademie.de/user/student/?from=2026-10-07&to=2026-10-07
-CATEGORIES:Pflicht
+DESCRIPTION:Studienleitung\nOptional\nDozent*innen: Marcus Stiglegger\n\nht
+ tps://ev3nts.filmakademie.de/user/student/?from=2026-10-07&to=2026-10-07
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40877@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261008T100000
 DTEND;TZID=Europe/Berlin:20261008T163000
 SUMMARY:Coaching (optional)
@@ -419,7 +421,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40873@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261008T173000
 DTEND;TZID=Europe/Berlin:20261008T190000
 SUMMARY:Project Hat: Crafting for Stop Motion (optional)
@@ -432,24 +434,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36339@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261012T093000
 DTEND;TZID=Europe/Berlin:20261012T113000
-SUMMARY:KI Themenwoche
+SUMMARY:KI Themenwoche (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mahl
- er\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit 
- Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donnerst
- ag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 A
- nimation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-10-12&to=2026-10-12
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mah
+ ler\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit
+  Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donners
+ tag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 
+ Animation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-10-12&to=2026-10-12
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39772@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261012T100000
 DTEND;TZID=Europe/Berlin:20261012T110000
 SUMMARY:General Meeting Animationsinstitut students (optional)
@@ -463,41 +465,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40744@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261012T113000
 DTEND;TZID=Europe/Berlin:20261012T163000
-SUMMARY:KI Themenwoche
+SUMMARY:KI Themenwoche (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mahl
- er\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit 
- Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donnerst
- ag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 A
- nimation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-10-12&to=2026-10-12
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mah
+ ler\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit
+  Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donners
+ tag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 
+ Animation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-10-12&to=2026-10-12
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36340@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261013T093000
 DTEND;TZID=Europe/Berlin:20261013T163000
-SUMMARY:KI Themenwoche
+SUMMARY:KI Themenwoche (optional)
 LOCATION:M 0.23a (Empfang)
-DESCRIPTION:Pflicht\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mahl
- er\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit 
- Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donnerst
- ag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 A
- nimation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-10-13&to=2026-10-13
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mah
+ ler\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit
+  Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donners
+ tag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 
+ Animation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-10-13&to=2026-10-13
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40645@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261013T170000
 DTEND;TZID=Europe/Berlin:20261013T190000
 SUMMARY:Game and Talk: Disco Elysium (optional)
@@ -510,24 +512,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36341@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261014T093000
 DTEND;TZID=Europe/Berlin:20261014T163000
-SUMMARY:KI Themenwoche
+SUMMARY:KI Themenwoche (optional)
 LOCATION:A 1.15 Computer Lab
-DESCRIPTION:Pflicht\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mahl
- er\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit 
- Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donnerst
- ag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 A
- nimation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-10-14&to=2026-10-14
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mah
+ ler\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit
+  Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donners
+ tag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 
+ Animation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-10-14&to=2026-10-14
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41238@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261014T181500
 DTEND;TZID=Europe/Berlin:20261014T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -540,7 +542,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39004@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261014T201500
 DTEND;TZID=Europe/Berlin:20261014T223000
 SUMMARY:Cine Classics - Turin Horse (optional)
@@ -554,24 +556,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36342@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261015T093000
 DTEND;TZID=Europe/Berlin:20261015T163000
-SUMMARY:KI Themenwoche
+SUMMARY:KI Themenwoche (optional)
 LOCATION:A 1.15 Computer Lab
-DESCRIPTION:Pflicht\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mahl
- er\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit 
- Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donnerst
- ag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 A
- nimation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-10-15&to=2026-10-15
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Anna Di Luce\, Cem Karayakas\, Mick Mah
+ ler\n\nÜbersicht:\n\nMontag\, 12. und Dienstag\, 13.10.2026\n\nPreviz mit
+  Cloudtools - offen für alle Interessierten\n\nMittwoch\, 14. und Donners
+ tag\, 15.10.2026\n\nComfy UI - begrenzt auf 12 Plätze\, Pflicht für R 2 
+ Animation\, alle Interessierten bitte einbuchen\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-10-15&to=2026-10-15
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41236@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261015T170000
 DTEND;TZID=Europe/Berlin:20261015T183000
 SUMMARY:Fachschaft Get Together (optional)
@@ -584,63 +586,63 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41409@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261016T093000
 DTEND;TZID=Europe/Berlin:20261016T163000
-SUMMARY:Film - und Mediengeschichte 2
+SUMMARY:Film - und Mediengeschichte 2 (optional)
 LOCATION:M 0.23b (ICLA)
-DESCRIPTION:Studienleitung\nPflicht\nDozent*innen: Andreas Rauscher\n\nhttp
- s://ev3nts.filmakademie.de/user/student/?from=2026-10-16&to=2026-10-16
-CATEGORIES:Pflicht
+DESCRIPTION:Studienleitung\nOptional\nDozent*innen: Andreas Rauscher\n\nhtt
+ ps://ev3nts.filmakademie.de/user/student/?from=2026-10-16&to=2026-10-16
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40386@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261019T093000
 DTEND;TZID=Europe/Berlin:20261019T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-10-19&to=2026-10-19
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-10-19&to=2026-10-19
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-33892@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261020T100000
 DTEND;TZID=Europe/Berlin:20261020T163000
-SUMMARY:Self Portrait
+SUMMARY:Self Portrait (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Regina Pessoa\nPflicht für: R2A\n\nhttp
- s://ev3nts.filmakademie.de/user/student/?from=2026-10-20&to=2026-10-20
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Regina Pessoa\nPflicht für: R2A\n\nhtt
+ ps://ev3nts.filmakademie.de/user/student/?from=2026-10-20&to=2026-10-20
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-33893@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261021T100000
 DTEND;TZID=Europe/Berlin:20261021T163000
-SUMMARY:Self Portrait
+SUMMARY:Self Portrait (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Regina Pessoa\nPflicht für: R2A\n\nhttp
- s://ev3nts.filmakademie.de/user/student/?from=2026-10-21&to=2026-10-21
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Regina Pessoa\nPflicht für: R2A\n\nhtt
+ ps://ev3nts.filmakademie.de/user/student/?from=2026-10-21&to=2026-10-21
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41248@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261021T181500
 DTEND;TZID=Europe/Berlin:20261021T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -653,20 +655,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-33894@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261022T100000
 DTEND;TZID=Europe/Berlin:20261022T163000
-SUMMARY:Self Portrait
+SUMMARY:Self Portrait (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Regina Pessoa\nPflicht für: R2A\n\nhttp
- s://ev3nts.filmakademie.de/user/student/?from=2026-10-22&to=2026-10-22
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Regina Pessoa\nPflicht für: R2A\n\nhtt
+ ps://ev3nts.filmakademie.de/user/student/?from=2026-10-22&to=2026-10-22
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41050@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261022T133000
 DTEND;TZID=Europe/Berlin:20261022T163000
 SUMMARY:Versicherungsschutz für Studierende (optional)
@@ -680,7 +682,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41197@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261022T173000
 DTEND;TZID=Europe/Berlin:20261022T220000
 SUMMARY:Project Hat: Crafting for Stop Motion (optional)
@@ -693,20 +695,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36359@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261023T090000
 DTEND;TZID=Europe/Berlin:20261023T120000
-SUMMARY:KLAUSUR Filmgeschichte 2
+SUMMARY:KLAUSUR Filmgeschichte 2 (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 26-10-23&to=2026-10-23
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 026-10-23&to=2026-10-23
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40962@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261023T122000
 DTEND;TZID=Europe/Berlin:20261023T132000
 SUMMARY:Coaching Stipendien/Förderungen/Art Residencies (optional)
@@ -731,7 +733,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41631@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261023T143000
 DTEND;TZID=Europe/Berlin:20261023T163000
 SUMMARY:Special Sccreening: Film & Television Institute of India (optional)
@@ -760,7 +762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39383@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261026T093000
 DTEND;TZID=Europe/Berlin:20261026T163000
 SUMMARY:Offener Drehbuchmontag (optional)
@@ -774,50 +776,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40422@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261026T093000
 DTEND;TZID=Europe/Berlin:20261026T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.30 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-10-26&to=2026-10-26
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-10-26&to=2026-10-26
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37700@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261027T100000
 DTEND;TZID=Europe/Berlin:20261027T163000
-SUMMARY:Visual experiments
+SUMMARY:Visual experiments (optional)
 LOCATION:A 0.13 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps:
- //ev3nts.filmakademie.de/user/student/?from=2026-10-27&to=2026-10-27
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps
+ ://ev3nts.filmakademie.de/user/student/?from=2026-10-27&to=2026-10-27
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37701@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261028T100000
 DTEND;TZID=Europe/Berlin:20261028T163000
-SUMMARY:Visual experiments
+SUMMARY:Visual experiments (optional)
 LOCATION:A 0.13 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps:
- //ev3nts.filmakademie.de/user/student/?from=2026-10-28&to=2026-10-28
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps
+ ://ev3nts.filmakademie.de/user/student/?from=2026-10-28&to=2026-10-28
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41249@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261028T181500
 DTEND;TZID=Europe/Berlin:20261028T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -830,7 +832,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41586@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261029T100000
 DTEND;TZID=Europe/Berlin:20261029T163000
 SUMMARY:Coaching (optional)
@@ -843,20 +845,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37702@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261029T100000
 DTEND;TZID=Europe/Berlin:20261029T163000
-SUMMARY:Visual experiments
+SUMMARY:Visual experiments (optional)
 LOCATION:A 0.13 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps:
- //ev3nts.filmakademie.de/user/student/?from=2026-10-29&to=2026-10-29
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps
+ ://ev3nts.filmakademie.de/user/student/?from=2026-10-29&to=2026-10-29
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41530@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261030T100000
 DTEND;TZID=Europe/Berlin:20261030T110000
 SUMMARY:Mind&Body - 01_Umgang und Regulation von Emotionen im Studienalltag
@@ -888,20 +890,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37703@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261030T100000
 DTEND;TZID=Europe/Berlin:20261030T163000
-SUMMARY:Visual experiments
+SUMMARY:Visual experiments (optional)
 LOCATION:A 0.13 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps:
- //ev3nts.filmakademie.de/user/student/?from=2026-10-30&to=2026-10-30
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Yingda Dong\nPflicht für: R2A\n\nhttps
+ ://ev3nts.filmakademie.de/user/student/?from=2026-10-30&to=2026-10-30
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41531@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261030T113000
 DTEND;TZID=Europe/Berlin:20261030T123000
 SUMMARY:Mind&Body - 01_Umgang und Regulation von Emotionen im Studienalltag
@@ -933,38 +935,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40423@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261102T093000
 DTEND;TZID=Europe/Berlin:20261102T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.31 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-11-02&to=2026-11-02
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-11-02&to=2026-11-02
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37745@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261103T100000
 DTEND;TZID=Europe/Berlin:20261103T123000
-SUMMARY:Einführung Medianet
+SUMMARY:Einführung Medianet (optional)
 LOCATION:A 0.13 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Viet Nguyen\nPflicht für: A2\, DA_AEP1\
- , DA_IM1\, DA_MD2\, DA_TD1\, MD_Diplom\, QS_A3\, R2A\n\nhttps://ev3nts.fil
- makademie.de/user/student/?from=2026-11-03&to=2026-11-03
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Viet Nguyen\nPflicht für: A2\, DA_AEP1
+ \, DA_IM1\, DA_MD2\, DA_TD1\, MD_Diplom\, QS_A3\, R2A\n\nhttps://ev3nts.fi
+ lmakademie.de/user/student/?from=2026-11-03&to=2026-11-03
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41677@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261104T170000
 DTEND;TZID=Europe/Berlin:20261104T200000
 SUMMARY:Game & Talk: Her Story (optional)
@@ -987,7 +989,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41250@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261104T181500
 DTEND;TZID=Europe/Berlin:20261104T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1000,7 +1002,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41383@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261105T173000
 DTEND;TZID=Europe/Berlin:20261105T210000
 SUMMARY:Project Hat: Crafting for Stop Motion (optional)
@@ -1013,20 +1015,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37099@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261106T100000
 DTEND;TZID=Europe/Berlin:20261106T160000
-SUMMARY:AKA Pitching
+SUMMARY:AKA Pitching (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2026-11-06&to=2026-11-06
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2026-11-06&to=2026-11-06
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38960@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261106T160000
 DTEND;TZID=Europe/Berlin:20261106T173000
 SUMMARY:Open Space (optional)
@@ -1039,24 +1041,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40424@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261109T093000
 DTEND;TZID=Europe/Berlin:20261109T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.30 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-11-09&to=2026-11-09
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-11-09&to=2026-11-09
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41786@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261109T173000
 DTEND;TZID=Europe/Berlin:20261109T193000
 SUMMARY:Fachschaftsmeeting (optional)
@@ -1069,20 +1071,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37917@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261110T100000
 DTEND;TZID=Europe/Berlin:20261110T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-11-10&to=2026-11-10
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-11-10&to=2026-11-10
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41509@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261110T170000
 DTEND;TZID=Europe/Berlin:20261110T180000
 SUMMARY:e-Dispo Einführung - extended (optional)
@@ -1100,20 +1102,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37918@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261111T100000
 DTEND;TZID=Europe/Berlin:20261111T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-11-11&to=2026-11-11
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-11-11&to=2026-11-11
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41510@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261111T170000
 DTEND;TZID=Europe/Berlin:20261111T180000
 SUMMARY:e-Dispo Einführung - extended (optional)
@@ -1131,7 +1133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41251@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261111T181500
 DTEND;TZID=Europe/Berlin:20261111T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1144,20 +1146,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37919@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261112T100000
 DTEND;TZID=Europe/Berlin:20261112T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-11-12&to=2026-11-12
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-11-12&to=2026-11-12
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41828@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261112T100000
 DTEND;TZID=Europe/Berlin:20261112T180000
 SUMMARY:Coaching (optional)
@@ -1170,7 +1172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41511@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261112T170000
 DTEND;TZID=Europe/Berlin:20261112T180000
 SUMMARY:e-Dispo Einführung - extended (optional)
@@ -1188,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36506@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261113T093000
 DTEND;TZID=Europe/Berlin:20261113T123000
 SUMMARY:Green Producing@FABW (optional)
@@ -1202,7 +1204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41936@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261113T140000
 DTEND;TZID=Europe/Berlin:20261113T160000
 SUMMARY:Coaching (optional)
@@ -1215,7 +1217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39384@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261116T093000
 DTEND;TZID=Europe/Berlin:20261116T163000
 SUMMARY:Offener Drehbuchmontag (optional)
@@ -1229,24 +1231,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40425@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261116T093000
 DTEND;TZID=Europe/Berlin:20261116T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.30 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-11-16&to=2026-11-16
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-11-16&to=2026-11-16
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41878@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261116T100000
 DTEND;TZID=Europe/Berlin:20261116T113000
 SUMMARY:A career in Stop Motion (optional)
@@ -1263,20 +1265,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37715@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261117T100000
 DTEND;TZID=Europe/Berlin:20261117T163000
-SUMMARY:Storyboarding Workshop
+SUMMARY:Storyboarding Workshop (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Christian Puille\nPflicht für: R2A\n\nh
- ttps://ev3nts.filmakademie.de/user/student/?from=2026-11-17&to=2026-11-17
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Christian Puille\nPflicht für: R2A\n\n
+ https://ev3nts.filmakademie.de/user/student/?from=2026-11-17&to=2026-11-17
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41862@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261117T180000
 DTEND;TZID=Europe/Berlin:20261117T210000
 SUMMARY:Barry Purves Master Class (optional)
@@ -1289,20 +1291,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37714@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261118T100000
 DTEND;TZID=Europe/Berlin:20261118T163000
-SUMMARY:Storyboarding Workshop
+SUMMARY:Storyboarding Workshop (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Christian Puille\nPflicht für: R2A\n\nh
- ttps://ev3nts.filmakademie.de/user/student/?from=2026-11-18&to=2026-11-18
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Christian Puille\nPflicht für: R2A\n\n
+ https://ev3nts.filmakademie.de/user/student/?from=2026-11-18&to=2026-11-18
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41252@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261118T181500
 DTEND;TZID=Europe/Berlin:20261118T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1315,45 +1317,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37499@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261119T093000
 DTEND;TZID=Europe/Berlin:20261119T163000
-SUMMARY:ANIMATIC Workshop
+SUMMARY:ANIMATIC Workshop (optional)
 LOCATION:LU 1.03 Seminarraum
-DESCRIPTION:Workshop\nPflicht\nDozent*innen: Revan Sarikaya\nPflicht für: 
- MS2\, R2A\n\nZiel des Seminares ist einen Überblick über die verschieden
- en Animatic Arten zubekommen.\n\nEs werden die Grundlagen durchgegangen\, 
- die zur Erstellung eines Animatics wichtig sind.\n\nZusätzlich wird die Z
- usammenarbeit zwischen Animationsregie und Schnitt besprochen.\n\nEs beste
- ht die Option für R2A die eigenen Semesterprojekte kurz zu pitchen.\n\nAb
- lauf:\n\nTAG 1\n\n1/2 Tag Seminar mit Powerpoint\n\n1/2 Tag Praktische Üb
- ung\n\nTAG2\n\n1/2 Tag Praktische Übung\n\n1/2 Tag Besprechung der Übung
- \n\nDanach evtl. Get Together\n\nBitte falls möglich mitbringen:\n\n- Zei
- chenTablets\n\n- IPad oder ähnliches device.\n\n- Stopmotion Puppe & Kame
- ra\n\n- oder andere Tools die zum schnellen erstellen eines Animatics ben
+DESCRIPTION:Workshop\nOptional\nDozent*innen: Revan Sarikaya\nPflicht für:
+  MS2\, R2A\n\nZiel des Seminares ist einen Überblick über die verschiede
+ nen Animatic Arten zubekommen.\n\nEs werden die Grundlagen durchgegangen\,
+  die zur Erstellung eines Animatics wichtig sind.\n\nZusätzlich wird die 
+ Zusammenarbeit zwischen Animationsregie und Schnitt besprochen.\n\nEs best
+ eht die Option für R2A die eigenen Semesterprojekte kurz zu pitchen.\n\nA
+ blauf:\n\nTAG 1\n\n1/2 Tag Seminar mit Powerpoint\n\n1/2 Tag Praktische Ü
+ bung\n\nTAG2\n\n1/2 Tag Praktische Übung\n\n1/2 Tag Besprechung der Übun
+ g\n\nDanach evtl. Get Together\n\nBitte falls möglich mitbringen:\n\n- Ze
+ ichenTablets\n\n- IPad oder ähnliches device.\n\n- Stopmotion Puppe & Kam
+ era\n\n- oder andere Tools die zum schnellen erstellen eines Animatics ben
  ötigt werden könnten.\n\nhttps://ev3nts.filmakademie.de/user/student/?fr
  om=2026-11-19&to=2026-11-19
-CATEGORIES:Pflicht
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37501@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261119T170000
 DTEND;TZID=Europe/Berlin:20261119T190000
-SUMMARY:Meet and Greet
+SUMMARY:Meet and Greet (optional)
 LOCATION:LU 1.03 Seminarraum
-DESCRIPTION:Meeting\nPflicht\nDozent*innen: Revan Sarikaya\nPflicht für: M
- S2\, R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-11-19&t
- o=2026-11-19
-CATEGORIES:Pflicht
+DESCRIPTION:Meeting\nOptional\nDozent*innen: Revan Sarikaya\nPflicht für: 
+ MS2\, R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2026-11-19&
+ to=2026-11-19
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41855@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261119T170000
 DTEND;TZID=Europe/Berlin:20261119T190000
 SUMMARY:Student's Life Drawing (optional)
@@ -1367,7 +1369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39001@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261119T170000
 DTEND;TZID=Europe/Berlin:20261119T193000
 SUMMARY:Cine Classics (optional)
@@ -1381,7 +1383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41384@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261119T173000
 DTEND;TZID=Europe/Berlin:20261119T210000
 SUMMARY:Project Hat: Crafting for Stop Motion (optional)
@@ -1394,31 +1396,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37500@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261120T093000
 DTEND;TZID=Europe/Berlin:20261120T163000
-SUMMARY:ANIMATIC Workshop
+SUMMARY:ANIMATIC Workshop (optional)
 LOCATION:LU 1.03 Seminarraum
-DESCRIPTION:Workshop\nPflicht\nDozent*innen: Revan Sarikaya\nPflicht für: 
- MS2\, R2A\n\nZiel des Seminares ist einen Überblick über die verschieden
- en Animatic Arten zubekommen.\n\nEs werden die Grundlagen durchgegangen\, 
- die zur Erstellung eines Animatics wichtig sind.\n\nZusätzlich wird die Z
- usammenarbeit zwischen Animationsregie und Schnitt besprochen.\n\nEs beste
- ht die Option für R2A die eigenen Semesterprojekte kurz zu pitchen.\n\nAb
- lauf:\n\nTAG 1\n\n1/2 Tag Seminar mit Powerpoint\n\n1/2 Tag Praktische Üb
- ung\n\nTAG2\n\n1/2 Tag Praktische Übung\n\n1/2 Tag Besprechung der Übung
- \n\nDanach evtl. Get Together\n\nBitte falls möglich mitbringen:\n\n- Zei
- chenTablets\n\n- IPad oder ähnliches device.\n\n- Stopmotion Puppe & Kame
- ra\n\n- oder andere Tools die zum schnellen erstellen eines Animatics ben
+DESCRIPTION:Workshop\nOptional\nDozent*innen: Revan Sarikaya\nPflicht für:
+  MS2\, R2A\n\nZiel des Seminares ist einen Überblick über die verschiede
+ nen Animatic Arten zubekommen.\n\nEs werden die Grundlagen durchgegangen\,
+  die zur Erstellung eines Animatics wichtig sind.\n\nZusätzlich wird die 
+ Zusammenarbeit zwischen Animationsregie und Schnitt besprochen.\n\nEs best
+ eht die Option für R2A die eigenen Semesterprojekte kurz zu pitchen.\n\nA
+ blauf:\n\nTAG 1\n\n1/2 Tag Seminar mit Powerpoint\n\n1/2 Tag Praktische Ü
+ bung\n\nTAG2\n\n1/2 Tag Praktische Übung\n\n1/2 Tag Besprechung der Übun
+ g\n\nDanach evtl. Get Together\n\nBitte falls möglich mitbringen:\n\n- Ze
+ ichenTablets\n\n- IPad oder ähnliches device.\n\n- Stopmotion Puppe & Kam
+ era\n\n- oder andere Tools die zum schnellen erstellen eines Animatics ben
  ötigt werden könnten.\n\nhttps://ev3nts.filmakademie.de/user/student/?fr
  om=2026-11-20&to=2026-11-20
-CATEGORIES:Pflicht
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38964@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261120T093000
 DTEND;TZID=Europe/Berlin:20261120T163000
 SUMMARY:Action Design - Einführung (optional)
@@ -1443,38 +1445,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40426@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261123T093000
 DTEND;TZID=Europe/Berlin:20261123T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.30 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-11-23&to=2026-11-23
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-11-23&to=2026-11-23
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37554@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261124T100000
 DTEND;TZID=Europe/Berlin:20261124T163000
-SUMMARY:Character Design
+SUMMARY:Character Design (optional)
 LOCATION:ZU.01
-DESCRIPTION:Pflicht\nDozent*innen: Naomi Calvo Morales\nPflicht für: A3\, 
- DA_AEP1\, DA_IM1\, R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?fro
- m=2026-11-24&to=2026-11-24
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Naomi Calvo Morales\nPflicht für: A3\,
+  DA_AEP1\, DA_IM1\, R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?fr
+ om=2026-11-24&to=2026-11-24
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37555@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261125T100000
 DTEND;TZID=Europe/Berlin:20261125T120000
 SUMMARY:Mentoring Character Design (optional)
@@ -1488,7 +1490,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41962@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261125T180000
 DTEND;TZID=Europe/Berlin:20261125T210000
 SUMMARY:Game and Talk: Grand Theft Auto VI (optional)
@@ -1504,7 +1506,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41253@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261125T181500
 DTEND;TZID=Europe/Berlin:20261125T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1517,7 +1519,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38965@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261126T170000
 DTEND;TZID=Europe/Berlin:20261126T183000
 SUMMARY:Internationale Programme: Vorstellung (optional)
@@ -1530,7 +1532,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41997@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261128T100000
 DTEND;TZID=Europe/Berlin:20261128T120000
 SUMMARY:Mentoring Character Design (optional)
@@ -1544,7 +1546,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39385@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261130T093000
 DTEND;TZID=Europe/Berlin:20261130T163000
 SUMMARY:Offener Drehbuchmontag (optional)
@@ -1558,41 +1560,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40427@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261130T093000
 DTEND;TZID=Europe/Berlin:20261130T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.30 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-11-30&to=2026-11-30
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-11-30&to=2026-11-30
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40428@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261201T093000
 DTEND;TZID=Europe/Berlin:20261201T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-12-01&to=2026-12-01
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-12-01&to=2026-12-01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41841@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261201T170000
 DTEND;TZID=Europe/Berlin:20261201T183000
 SUMMARY:Internationaler Stammtisch (optional)
@@ -1605,20 +1607,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41401@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261202T100000
 DTEND;TZID=Europe/Berlin:20261202T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-02&to=2026-12-02
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-02&to=2026-12-02
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41254@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261202T181500
 DTEND;TZID=Europe/Berlin:20261202T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1631,20 +1633,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41402@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261203T100000
 DTEND;TZID=Europe/Berlin:20261203T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-03&to=2026-12-03
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-03&to=2026-12-03
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41856@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261203T170000
 DTEND;TZID=Europe/Berlin:20261203T190000
 SUMMARY:Student's Life Drawing (optional)
@@ -1658,7 +1660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41385@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261203T173000
 DTEND;TZID=Europe/Berlin:20261203T210000
 SUMMARY:Project Hat: Crafting for Stop Motion (optional)
@@ -1671,20 +1673,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41403@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261204T100000
 DTEND;TZID=Europe/Berlin:20261204T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:G 1.15 Projektraum
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-04&to=2026-12-04
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-04&to=2026-12-04
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42112@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261204T170000
 DTEND;TZID=Europe/Berlin:20261204T190000
 SUMMARY:Faschaftsmeeting (optional)
@@ -1697,23 +1699,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40450@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261207T093000
 DTEND;TZID=Europe/Berlin:20261207T163000
-SUMMARY:R2A Milestone 1 - Animatic Presentation WIP
+SUMMARY:R2A Milestone 1 - Animatic Presentation WIP (optional)
 LOCATION:M 2.25 Seminarraum
-DESCRIPTION:Internal Project Presentation\nPflicht\nDozent*innen: Verena Fe
- ls\, Martin Schmidt\nPflicht für: R2A\n\nR2A Milestone 1 - Animatic Prese
- ntation WIP\n\nWe present the current status of your project’s animatic 
- to the group and receive feedback.\n\nhttps://ev3nts.filmakademie.de/user/
- student/?from=2026-12-07&to=2026-12-07
-CATEGORIES:Pflicht
+DESCRIPTION:Internal Project Presentation\nOptional\nDozent*innen: Verena F
+ els\, Martin Schmidt\nPflicht für: R2A\n\nR2A Milestone 1 - Animatic Pres
+ entation WIP\n\nWe present the current status of your project’s animatic
+  to the group and receive feedback.\n\nhttps://ev3nts.filmakademie.de/user
+ /student/?from=2026-12-07&to=2026-12-07
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42034@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261207T100000
 DTEND;TZID=Europe/Berlin:20261207T163000
 SUMMARY:Houdini Intro (optional)
@@ -1727,7 +1729,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41991@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261207T170000
 DTEND;TZID=Europe/Berlin:20261207T190000
 SUMMARY:Project Hat: Reading Circle (optional)
@@ -1740,7 +1742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42182@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261207T170000
 DTEND;TZID=Europe/Berlin:20261207T190000
 SUMMARY:The Mandalorian and Grogu - Sequence Breakdown: The VFX behind the 
@@ -1754,7 +1756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42101@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261208T100000
 DTEND;TZID=Europe/Berlin:20261208T163000
 SUMMARY:Coaching (optional)
@@ -1767,7 +1769,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42035@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261208T100000
 DTEND;TZID=Europe/Berlin:20261208T163000
 SUMMARY:Houdini Intro (optional)
@@ -1781,7 +1783,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42104@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261208T170000
 DTEND;TZID=Europe/Berlin:20261208T190000
 SUMMARY:Project Hat: Gingerbread Houses (optional)
@@ -1794,21 +1796,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41026@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261209T100000
 DTEND;TZID=Europe/Berlin:20261209T123000
-SUMMARY:Basics der Arbeit 1 - 4
+SUMMARY:Basics der Arbeit 1 - 4 (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n\
- nhttps://ev3nts.filmakademie.de/user/student/?from=2026-12-09&to=2026-12-0
- 9
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n
+ \nhttps://ev3nts.filmakademie.de/user/student/?from=2026-12-09&to=2026-12-
+ 09
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41255@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261209T181500
 DTEND;TZID=Europe/Berlin:20261209T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1821,7 +1823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42030@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261209T193000
 DTEND;TZID=Europe/Berlin:20261209T220000
 SUMMARY:Christmas Cringe 2026 (optional)
@@ -1834,63 +1836,63 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41736@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261210T100000
 DTEND;TZID=Europe/Berlin:20261210T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:ZU.01
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-10&to=2026-12-10
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-10&to=2026-12-10
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41737@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261211T100000
 DTEND;TZID=Europe/Berlin:20261211T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:ZU.01
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-11&to=2026-12-11
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-11&to=2026-12-11
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40430@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261214T093000
 DTEND;TZID=Europe/Berlin:20261214T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.25 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-12-14&to=2026-12-14
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-12-14&to=2026-12-14
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41735@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261215T100000
 DTEND;TZID=Europe/Berlin:20261215T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:ZU.01
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-15&to=2026-12-15
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-15&to=2026-12-15
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40623@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261215T170000
 DTEND;TZID=Europe/Berlin:20261215T210000
 SUMMARY:Weihnachtsmarkt AI\, Asta (optional)
@@ -1903,20 +1905,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41738@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261216T100000
 DTEND;TZID=Europe/Berlin:20261216T163000
-SUMMARY:Basics of Animation
+SUMMARY:Basics of Animation (optional)
 LOCATION:ZU.01
-DESCRIPTION:Pflicht\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttps
- ://ev3nts.filmakademie.de/user/student/?from=2026-12-16&to=2026-12-16
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Urte Zintler\nPflicht für: R2A\n\nhttp
+ s://ev3nts.filmakademie.de/user/student/?from=2026-12-16&to=2026-12-16
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41674@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261216T170000
 DTEND;TZID=Europe/Berlin:20261216T220000
 SUMMARY:Project Hat: Drachen und Verliese (optional)
@@ -1930,7 +1932,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41256@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261216T181500
 DTEND;TZID=Europe/Berlin:20261216T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -1943,7 +1945,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39005@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261216T190000
 DTEND;TZID=Europe/Berlin:20261216T223000
 SUMMARY:Cine Classics - Turin Horse (optional)
@@ -1957,7 +1959,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41532@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261217T090000
 DTEND;TZID=Europe/Berlin:20261217T095000
 SUMMARY:Mind&Body - 02_Stressmanagement & Achtsamkeit_1 (optional)
@@ -1989,20 +1991,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37436@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261217T100000
 DTEND;TZID=Europe/Berlin:20261217T213000
-SUMMARY:Tage des Films
+SUMMARY:Tage des Films (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 26-12-17&to=2026-12-17
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 026-12-17&to=2026-12-17
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-36326@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261217T163000
 DTEND;TZID=Europe/Berlin:20261217T183000
 SUMMARY:Glühwein im Flur (optional)
@@ -2018,54 +2020,54 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37437@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261218T100000
 DTEND;TZID=Europe/Berlin:20261218T183000
-SUMMARY:Tage des Films
+SUMMARY:Tage des Films (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 26-12-18&to=2026-12-18
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 026-12-18&to=2026-12-18
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42311@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20261221T093000
 DTEND;TZID=Europe/Berlin:20261221T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:Zoom
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2026-12-21&to=2026-12-21
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2026-12-21&to=2026-12-21
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40459@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270111T093000
 DTEND;TZID=Europe/Berlin:20270111T163000
-SUMMARY:R2A Seminar & Menotring
+SUMMARY:R2A Seminar & Menotring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Production plan for R2A\nPflicht\nDozent*innen: Verena Fels\, M
- artin Schmidt\nPflicht für: R2A\n\nWe learn how to plan an animated short
-  film throughout the semester until July. We get an introduction to the ke
- y aspects of animation production and learn how to create a production pla
- n and structure a project for animation.\n\nhttps://ev3nts.filmakademie.de
- /user/student/?from=2027-01-11&to=2027-01-11
-CATEGORIES:Pflicht
+DESCRIPTION:Production plan for R2A\nOptional\nDozent*innen: Verena Fels\, 
+ Martin Schmidt\nPflicht für: R2A\n\nWe learn how to plan an animated shor
+ t film throughout the semester until July. We get an introduction to the k
+ ey aspects of animation production and learn how to create a production pl
+ an and structure a project for animation.\n\nhttps://ev3nts.filmakademie.d
+ e/user/student/?from=2027-01-11&to=2027-01-11
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41533@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270113T090000
 DTEND;TZID=Europe/Berlin:20270113T100000
 SUMMARY:Mind&Body - 02_Stressmanagement & Achtsamkeit_2 (optional)
@@ -2097,34 +2099,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41027@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270113T100000
 DTEND;TZID=Europe/Berlin:20270113T130000
-SUMMARY:Basics der Arbeit 1 - 4
+SUMMARY:Basics der Arbeit 1 - 4 (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n\
- nhttps://ev3nts.filmakademie.de/user/student/?from=2027-01-13&to=2027-01-1
- 3
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n
+ \nhttps://ev3nts.filmakademie.de/user/student/?from=2027-01-13&to=2027-01-
+ 13
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fa-37949@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+UID:fa-37961@ev3nts.filmakademie.de
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270114T093000
 DTEND;TZID=Europe/Berlin:20270114T163000
-SUMMARY:Einführung: Montage/Schnitt - Postproduction Workflows
+SUMMARY:Postproduktion an der FABW: Postproduction Workflows (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Katja Fischer\, Sven Nuri\n\nhttps://ev3
- nts.filmakademie.de/user/student/?from=2027-01-14&to=2027-01-14
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Ebrahim Alfadhala\, Gökce Onur\, Micha
+ el Schott\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-01-14&
+ to=2027-01-14
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37950@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270114T170000
 DTEND;TZID=Europe/Berlin:20270114T190000
 SUMMARY:Storyteller's Programm (optional)
@@ -2136,66 +2139,69 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fa-37961@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+UID:fa-37949@ev3nts.filmakademie.de
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270115T093000
 DTEND;TZID=Europe/Berlin:20270115T163000
-SUMMARY:Postproduktion an der FABW: Postproduction Workflows
+SUMMARY:Postproduction & Workflows im Schneideraum (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\nDozent*innen: Ebrahim Alfadhala\, Gökce Onur\, Michae
- l Schott\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-01-15&t
- o=2027-01-15
-CATEGORIES:Pflicht
+DESCRIPTION:Arbeiten im Team\nOptional\nDozent*innen: Katja Fischer\, Sven 
+ Nuri\n\nSven Nuri\, Post Production Supervisor und Katja Fischer\, Editori
+ n geben Einblicke in Abläufe\, Strategien und Herangehensweisen am Beispi
+ el aktueller Produktionen.\n\nhttps://ev3nts.filmakademie.de/user/student/
+ ?from=2027-01-15&to=2027-01-15
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40431@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270118T093000
 DTEND;TZID=Europe/Berlin:20270118T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-01-18&to=2027-01-18
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-01-18&to=2027-01-18
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40811@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270120T170000
 DTEND;TZID=Europe/Berlin:20270120T190000
-SUMMARY:Pitching 2. Jahres-Projekte Werbefilm und Animationsfilm.
+SUMMARY:Pitching 2. Jahres-Projekte Werbefilm und Animationsfilm. (optional
+ )
 LOCATION:MET 1.13 Seminarraum
-DESCRIPTION:Pflicht\nPflicht für: BK2\, MS2\, P2\, R2A\, Rwer2\n\nOrt: Fil
- mgalerie (M 0.23b ICLA)\n\nhttps://ev3nts.filmakademie.de/user/student/?fr
- om=2027-01-20&to=2027-01-20
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nPflicht für: BK2\, MS2\, P2\, R2A\, Rwer2\n\nOrt: Fi
+ lmgalerie (M 0.23b ICLA)\n\nhttps://ev3nts.filmakademie.de/user/student/?f
+ rom=2027-01-20&to=2027-01-20
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37100@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270122T100000
 DTEND;TZID=Europe/Berlin:20270122T160000
-SUMMARY:AKA Pitching
+SUMMARY:AKA Pitching (optional)
 LOCATION:Bühne AdK
-DESCRIPTION:Pflicht\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2027-01-22&to=2027-01-22
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2027-01-22&to=2027-01-22
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38961@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270122T160000
 DTEND;TZID=Europe/Berlin:20270122T173000
 SUMMARY:Open Space (optional)
@@ -2208,7 +2214,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39386@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270125T093000
 DTEND;TZID=Europe/Berlin:20270125T163000
 SUMMARY:Offener Drehbuchmontag (optional)
@@ -2222,39 +2228,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40406@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270125T100000
 DTEND;TZID=Europe/Berlin:20270125T123000
-SUMMARY:Animatic Präsentation - R2A Milestone 3
+SUMMARY:Animatic Präsentation - R2A Milestone 3 (optional)
 LOCATION:A 0.06 Grading Suite
-DESCRIPTION:Pflicht\nDozent*innen: Constanze Bühner\, Verena Fels\, Andrea
- s Hykade\, Yannick Paul Petzold\, Jan Pinkava\, Martin Schmidt\, Urte Zint
- ler\nPflicht für: R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?fro
- m=2027-01-25&to=2027-01-25
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Constanze Bühner\, Verena Fels\, Andre
+ as Hykade\, Yannick Paul Petzold\, Jan Pinkava\, Martin Schmidt\, Urte Zin
+ tler\nPflicht für: R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?fr
+ om=2027-01-25&to=2027-01-25
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40464@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270126T093000
 DTEND;TZID=Europe/Berlin:20270126T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-01-26&to=2027-01-26
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-01-26&to=2027-01-26
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41675@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270126T170000
 DTEND;TZID=Europe/Berlin:20270126T220000
 SUMMARY:Project Hat: Drachen und Verliese (optional)
@@ -2268,21 +2274,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42317@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270127T163000
 DTEND;TZID=Europe/Berlin:20270127T203000
-SUMMARY:R2A - Color & Mood Workshop
+SUMMARY:R2A - Color & Mood Workshop (optional)
 LOCATION:Zoom
-DESCRIPTION:Pflicht\nDozent*innen: DJ Cleland - Hura\nPflicht für: R2A\n\n
- We learn how to handle Color and Value Boads\n\nhttps://ev3nts.filmakademi
- e.de/user/student/?from=2027-01-27&to=2027-01-27
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: DJ Cleland - Hura\nPflicht für: R2A\n\
+ nWe learn how to handle Color and Value Boads\n\nhttps://ev3nts.filmakadem
+ ie.de/user/student/?from=2027-01-27&to=2027-01-27
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41257@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270127T181500
 DTEND;TZID=Europe/Berlin:20270127T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2295,21 +2301,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42318@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270128T163000
 DTEND;TZID=Europe/Berlin:20270128T203000
-SUMMARY:R2A - Color & Mood Workshop
+SUMMARY:R2A - Color & Mood Workshop (optional)
 LOCATION:Zoom
-DESCRIPTION:Pflicht\nDozent*innen: DJ Cleland - Hura\nPflicht für: R2A\n\n
- We learn how to handle Color and Value Boads\n\nhttps://ev3nts.filmakademi
- e.de/user/student/?from=2027-01-28&to=2027-01-28
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: DJ Cleland - Hura\nPflicht für: R2A\n\
+ nWe learn how to handle Color and Value Boads\n\nhttps://ev3nts.filmakadem
+ ie.de/user/student/?from=2027-01-28&to=2027-01-28
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39002@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270128T170000
 DTEND;TZID=Europe/Berlin:20270128T193000
 SUMMARY:Cine Classics (optional)
@@ -2323,7 +2329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37933@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270129T093000
 DTEND;TZID=Europe/Berlin:20270129T163000
 SUMMARY:ActionDesign Seminar auf Anmeldung (optional)
@@ -2336,38 +2342,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42319@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270129T163000
 DTEND;TZID=Europe/Berlin:20270129T203000
-SUMMARY:R2A - Color & Mood Workshop
+SUMMARY:R2A - Color & Mood Workshop (optional)
 LOCATION:Zoom
-DESCRIPTION:Pflicht\nDozent*innen: DJ Cleland - Hura\nPflicht für: R2A\n\n
- We learn how to handle Color and Value Boads\n\nhttps://ev3nts.filmakademi
- e.de/user/student/?from=2027-01-29&to=2027-01-29
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: DJ Cleland - Hura\nPflicht für: R2A\n\
+ nWe learn how to handle Color and Value Boads\n\nhttps://ev3nts.filmakadem
+ ie.de/user/student/?from=2027-01-29&to=2027-01-29
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40432@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270201T093000
 DTEND;TZID=Europe/Berlin:20270201T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-02-01&to=2027-02-01
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-02-01&to=2027-02-01
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42194@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270202T170000
 DTEND;TZID=Europe/Berlin:20270202T190000
 SUMMARY:Internationaler Stammtisch (optional)
@@ -2380,7 +2386,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41258@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270203T181500
 DTEND;TZID=Europe/Berlin:20270203T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2393,7 +2399,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39387@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270208T093000
 DTEND;TZID=Europe/Berlin:20270208T163000
 SUMMARY:Offener Drehbuchmontag (optional)
@@ -2406,24 +2412,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40433@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270208T093000
 DTEND;TZID=Europe/Berlin:20270208T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-02-08&to=2027-02-08
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-02-08&to=2027-02-08
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41259@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270210T181500
 DTEND;TZID=Europe/Berlin:20270210T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2436,38 +2442,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40434@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270215T093000
 DTEND;TZID=Europe/Berlin:20270215T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-02-15&to=2027-02-15
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-02-15&to=2027-02-15
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41028@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270216T133000
 DTEND;TZID=Europe/Berlin:20270216T163000
-SUMMARY:Basics der Arbeit 1 - 4
+SUMMARY:Basics der Arbeit 1 - 4 (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n\
- nhttps://ev3nts.filmakademie.de/user/student/?from=2027-02-16&to=2027-02-1
- 6
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n
+ \nhttps://ev3nts.filmakademie.de/user/student/?from=2027-02-16&to=2027-02-
+ 16
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41260@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270217T181500
 DTEND;TZID=Europe/Berlin:20270217T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2480,7 +2486,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39388@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270222T093000
 DTEND;TZID=Europe/Berlin:20270222T163000
 SUMMARY:Offener Drehbuchmontag (optional)
@@ -2493,21 +2499,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38117@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270222T100000
 DTEND;TZID=Europe/Berlin:20270222T123000
-SUMMARY:Semesterpräsentationen Animation 2
+SUMMARY:Semesterpräsentationen Animation 2 (optional)
 LOCATION:A 0.06 Grading Suite
-DESCRIPTION:Pflicht\nDozent*innen: Verena Fels\, Anna Matacz\, Jan Pinkava\
- , Martin Schmidt\nPflicht für: A2\, R2A\n\nhttps://ev3nts.filmakademie.de
- /user/student/?from=2027-02-22&to=2027-02-22
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Verena Fels\, Anna Matacz\, Jan Pinkava
+ \, Martin Schmidt\nPflicht für: A2\, R2A\n\nhttps://ev3nts.filmakademie.d
+ e/user/student/?from=2027-02-22&to=2027-02-22
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41261@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270224T181500
 DTEND;TZID=Europe/Berlin:20270224T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2520,7 +2526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41262@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270303T181500
 DTEND;TZID=Europe/Berlin:20270303T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2533,7 +2539,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39006@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270303T201500
 DTEND;TZID=Europe/Berlin:20270303T223000
 SUMMARY:Cine Classics - Turin Horse (optional)
@@ -2547,7 +2553,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41263@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270310T181500
 DTEND;TZID=Europe/Berlin:20270310T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2560,7 +2566,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41264@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270317T181500
 DTEND;TZID=Europe/Berlin:20270317T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2573,7 +2579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41265@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270324T181500
 DTEND;TZID=Europe/Berlin:20270324T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2586,7 +2592,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41266@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270331T181500
 DTEND;TZID=Europe/Berlin:20270331T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2599,20 +2605,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37936@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270405T093000
 DTEND;TZID=Europe/Berlin:20270405T163000
-SUMMARY:SoSe Auftakt: Mind & Body
+SUMMARY:SoSe Auftakt: Mind & Body (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-04-05&to=2027-04-05
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-04-05&to=2027-04-05
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38370@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270407T093000
 DTEND;TZID=Europe/Berlin:20270407T163000
 SUMMARY:Sequenzanalyse (optional)
@@ -2625,7 +2631,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41267@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270407T181500
 DTEND;TZID=Europe/Berlin:20270407T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2638,7 +2644,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38369@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270408T093000
 DTEND;TZID=Europe/Berlin:20270408T163000
 SUMMARY:Sequenzanalyse (optional)
@@ -2651,38 +2657,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40435@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270412T093000
 DTEND;TZID=Europe/Berlin:20270412T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.25 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-04-12&to=2027-04-12
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-04-12&to=2027-04-12
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41029@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270414T100000
 DTEND;TZID=Europe/Berlin:20270414T130000
-SUMMARY:Basics der Arbeit 1 - 4
-LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n\
- nhttps://ev3nts.filmakademie.de/user/student/?from=2027-04-14&to=2027-04-1
- 4
-CATEGORIES:Pflicht
+SUMMARY:Basics der Arbeit 1 - 4 (optional)
+LOCATION:A 0.13 Seminarraum
+DESCRIPTION:Optional\nDozent*innen: Andreas Ulmer\nPflicht für: A2\, R2A\n
+ \nhttps://ev3nts.filmakademie.de/user/student/?from=2027-04-14&to=2027-04-
+ 14
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41268@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270414T181500
 DTEND;TZID=Europe/Berlin:20270414T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2695,20 +2701,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37101@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270416T100000
 DTEND;TZID=Europe/Berlin:20270416T160000
-SUMMARY:AKA Pitching
+SUMMARY:AKA Pitching (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2027-04-16&to=2027-04-16
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2027-04-16&to=2027-04-16
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38962@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270416T160000
 DTEND;TZID=Europe/Berlin:20270416T173000
 SUMMARY:Open Space (optional)
@@ -2721,24 +2727,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40436@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270419T093000
 DTEND;TZID=Europe/Berlin:20270419T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.30 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-04-19&to=2027-04-19
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-04-19&to=2027-04-19
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41269@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270421T181500
 DTEND;TZID=Europe/Berlin:20270421T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2751,7 +2757,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39007@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270421T201500
 DTEND;TZID=Europe/Berlin:20270421T223000
 SUMMARY:Cine Classics - Turin Horse (optional)
@@ -2765,50 +2771,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40437@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270426T093000
 DTEND;TZID=Europe/Berlin:20270426T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-04-26&to=2027-04-26
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-04-26&to=2027-04-26
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38126@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270427T100000
 DTEND;TZID=Europe/Berlin:20270427T163000
-SUMMARY:FMX 2027
+SUMMARY:FMX 2027 (optional)
 LOCATION:Extern
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-04-27&to=2027-04-27
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-04-27&to=2027-04-27
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38127@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270428T100000
 DTEND;TZID=Europe/Berlin:20270428T163000
-SUMMARY:FMX 2027
+SUMMARY:FMX 2027 (optional)
 LOCATION:Extern
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-04-28&to=2027-04-28
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-04-28&to=2027-04-28
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41270@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270428T181500
 DTEND;TZID=Europe/Berlin:20270428T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2821,50 +2827,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38128@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270429T100000
 DTEND;TZID=Europe/Berlin:20270429T163000
-SUMMARY:FMX 2027
+SUMMARY:FMX 2027 (optional)
 LOCATION:Extern
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-04-29&to=2027-04-29
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-04-29&to=2027-04-29
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38129@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270430T100000
 DTEND;TZID=Europe/Berlin:20270430T163000
-SUMMARY:FMX 2027
+SUMMARY:FMX 2027 (optional)
 LOCATION:Extern
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-04-30&to=2027-04-30
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-04-30&to=2027-04-30
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40438@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270503T093000
 DTEND;TZID=Europe/Berlin:20270503T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-05-03&to=2027-05-03
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-05-03&to=2027-05-03
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41271@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270505T181500
 DTEND;TZID=Europe/Berlin:20270505T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2877,66 +2883,66 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40439@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270510T093000
 DTEND;TZID=Europe/Berlin:20270510T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-05-10&to=2027-05-10
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-05-10&to=2027-05-10
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42113@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270510T100000
 DTEND;TZID=Europe/Berlin:20270510T163000
-SUMMARY:Animation Principles
+SUMMARY:Animation Principles (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\,
-  R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-10&to=20
- 27-05-10
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\
+ , R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-10&to=2
+ 027-05-10
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42114@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270511T100000
 DTEND;TZID=Europe/Berlin:20270511T163000
-SUMMARY:Animation Principles
+SUMMARY:Animation Principles (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\,
-  R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-11&to=20
- 27-05-11
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\
+ , R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-11&to=2
+ 027-05-11
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42115@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270512T100000
 DTEND;TZID=Europe/Berlin:20270512T163000
-SUMMARY:Animation Principles
+SUMMARY:Animation Principles (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\,
-  R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-12&to=20
- 27-05-12
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\
+ , R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-12&to=2
+ 027-05-12
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41272@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270512T181500
 DTEND;TZID=Europe/Berlin:20270512T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2949,35 +2955,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42116@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270513T100000
 DTEND;TZID=Europe/Berlin:20270513T163000
-SUMMARY:Animation Principles
+SUMMARY:Animation Principles (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\,
-  R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-13&to=20
- 27-05-13
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\
+ , R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-13&to=2
+ 027-05-13
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-42117@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270514T100000
 DTEND;TZID=Europe/Berlin:20270514T163000
-SUMMARY:Animation Principles
+SUMMARY:Animation Principles (optional)
 LOCATION:A 1.14 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\,
-  R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-14&to=20
- 27-05-14
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Florian Wagner\nPflicht für: CH.ANIM1\
+ , R2A\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-14&to=2
+ 027-05-14
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41273@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270519T181500
 DTEND;TZID=Europe/Berlin:20270519T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -2990,7 +2996,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39003@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270520T170000
 DTEND;TZID=Europe/Berlin:20270520T193000
 SUMMARY:Cine Classics (optional)
@@ -3004,20 +3010,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37102@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270521T100000
 DTEND;TZID=Europe/Berlin:20270521T160000
-SUMMARY:AKA Pitching
+SUMMARY:AKA Pitching (optional)
 LOCATION:Albrecht-Ade-Studio
-DESCRIPTION:Pflicht\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakade
- mie.de/user/student/?from=2027-05-21&to=2027-05-21
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\nDozent*innen: Sibylle Kurz\n\nhttps://ev3nts.filmakad
+ emie.de/user/student/?from=2027-05-21&to=2027-05-21
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38963@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270521T160000
 DTEND;TZID=Europe/Berlin:20270521T173000
 SUMMARY:Open Space (optional)
@@ -3030,23 +3036,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40456@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270525T093000
 DTEND;TZID=Europe/Berlin:20270525T163000
-SUMMARY:R2A Milestone 4 - Rough Animation Presenation
+SUMMARY:R2A Milestone 4 - Rough Animation Presenation (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Pflicht\nDozent*innen: Verena Fels\, Martin Schmidt\nPflicht f
+DESCRIPTION:Optional\nDozent*innen: Verena Fels\, Martin Schmidt\nPflicht f
  ür: R2A\n\nWe present the final status of our project’s rough animation
   to the group and receive feedback for the final refinements of the projec
  t.\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2027-05-25&to=2027
  -05-25
-CATEGORIES:Pflicht
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41274@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270526T181500
 DTEND;TZID=Europe/Berlin:20270526T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3059,24 +3065,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40441@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270531T093000
 DTEND;TZID=Europe/Berlin:20270531T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-05-31&to=2027-05-31
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-05-31&to=2027-05-31
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41275@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270602T181500
 DTEND;TZID=Europe/Berlin:20270602T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3089,7 +3095,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37943@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270604T093000
 DTEND;TZID=Europe/Berlin:20270604T163000
 SUMMARY:ActionDesign Workshop (optional)
@@ -3103,24 +3109,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40442@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270607T093000
 DTEND;TZID=Europe/Berlin:20270607T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-06-07&to=2027-06-07
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-06-07&to=2027-06-07
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41276@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270609T181500
 DTEND;TZID=Europe/Berlin:20270609T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3133,24 +3139,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40443@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270614T093000
 DTEND;TZID=Europe/Berlin:20270614T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-06-14&to=2027-06-14
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-06-14&to=2027-06-14
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41277@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270616T181500
 DTEND;TZID=Europe/Berlin:20270616T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3163,24 +3169,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40444@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270621T093000
 DTEND;TZID=Europe/Berlin:20270621T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-06-21&to=2027-06-21
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-06-21&to=2027-06-21
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41278@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270623T181500
 DTEND;TZID=Europe/Berlin:20270623T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3193,7 +3199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-39008@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270623T201500
 DTEND;TZID=Europe/Berlin:20270623T223000
 SUMMARY:Cine Classics - Turin Horse (optional)
@@ -3207,24 +3213,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40445@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270628T093000
 DTEND;TZID=Europe/Berlin:20270628T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-06-28&to=2027-06-28
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-06-28&to=2027-06-28
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41279@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270630T181500
 DTEND;TZID=Europe/Berlin:20270630T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3237,24 +3243,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40446@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270705T093000
 DTEND;TZID=Europe/Berlin:20270705T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-07-05&to=2027-07-05
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-07-05&to=2027-07-05
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41280@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270707T181500
 DTEND;TZID=Europe/Berlin:20270707T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3267,24 +3273,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40447@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270712T093000
 DTEND;TZID=Europe/Berlin:20270712T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-07-12&to=2027-07-12
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-07-12&to=2027-07-12
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41281@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270714T181500
 DTEND;TZID=Europe/Berlin:20270714T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3297,24 +3303,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40448@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270719T093000
 DTEND;TZID=Europe/Berlin:20270719T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-07-19&to=2027-07-19
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-07-19&to=2027-07-19
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41282@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270721T181500
 DTEND;TZID=Europe/Berlin:20270721T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3327,50 +3333,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-40449@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270726T093000
 DTEND;TZID=Europe/Berlin:20270726T163000
-SUMMARY:R2A Seminar & Mentoring
+SUMMARY:R2A Seminar & Mentoring (optional)
 LOCATION:M 2.18 Seminarraum
-DESCRIPTION:Directing 2 Animation Curriculum\nPflicht\nDozent*innen: Verena
-  Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curricu
- lum\n\nWe step into the world of animation and learn how to create a anima
- ted short format project\, developing your own visual language to express 
- our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/user
- /student/?from=2027-07-26&to=2027-07-26
-CATEGORIES:Pflicht
+DESCRIPTION:Directing 2 Animation Curriculum\nOptional\nDozent*innen: Veren
+ a Fels\, Martin Schmidt\nPflicht für: R2A\n\nDirecting 2 Animation Curric
+ ulum\n\nWe step into the world of animation and learn how to create a anim
+ ated short format project\, developing your own visual language to express
+  our thoughts\, ideas\, and stories.\n\nhttps://ev3nts.filmakademie.de/use
+ r/student/?from=2027-07-26&to=2027-07-26
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38999@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270727T133000
 DTEND;TZID=Europe/Berlin:20270727T163000
-SUMMARY:Präsentationen
+SUMMARY:Präsentationen (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-07-27&to=2027-07-27
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-07-27&to=2027-07-27
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-37946@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270728T093000
 DTEND;TZID=Europe/Berlin:20270728T163000
-SUMMARY:Präsentationen
+SUMMARY:Präsentationen (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-07-28&to=2027-07-28
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-07-28&to=2027-07-28
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-41283@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270728T181500
 DTEND;TZID=Europe/Berlin:20270728T194500
 SUMMARY:German Lesson Course Advanced (optional)
@@ -3383,28 +3389,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38268@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270729T093000
 DTEND;TZID=Europe/Berlin:20270729T163000
-SUMMARY:Präsentationen
+SUMMARY:Präsentationen (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-07-29&to=2027-07-29
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-07-29&to=2027-07-29
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa-38267@ev3nts.filmakademie.de
-DTSTAMP:20261215T084535Z
+DTSTAMP:20261216T042428Z
 DTSTART;TZID=Europe/Berlin:20270730T093000
 DTEND;TZID=Europe/Berlin:20270730T163000
-SUMMARY:Präsentationen
+SUMMARY:Präsentationen (optional)
 LOCATION:Caligari-Kino
-DESCRIPTION:Pflicht\n\nhttps://ev3nts.filmakademie.de/user/student/?from=20
- 27-07-30&to=2027-07-30
-CATEGORIES:Pflicht
+DESCRIPTION:Optional\n\nhttps://ev3nts.filmakademie.de/user/student/?from=2
+ 027-07-30&to=2027-07-30
+CATEGORIES:Optional
 STATUS:CONFIRMED
-TRANSP:OPAQUE
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
